@@ -1,0 +1,59 @@
+{
+  "route": "Practice route A",
+  "segments": [
+    {
+      "id": "A",
+      "lengthM": 42.5
+    },
+    {
+      "id": "B",
+      "lengthM": 25.5
+    },
+    {
+      "id": "C",
+      "lengthM": 18
+    },
+    {
+      "id": "D",
+      "lengthM": 14
+    }
+  ],
+  "observations": [
+    {
+      "id": "N04",
+      "segment": "B",
+      "offsetM": 25.5,
+      "condition": "clear"
+    },
+    {
+      "id": "N01",
+      "segment": "A",
+      "offsetM": 12.5,
+      "condition": "leaf litter"
+    },
+    {
+      "id": "N01",
+      "segment": "C",
+      "offsetM": 4,
+      "condition": "clear"
+    },
+    {
+      "id": "N09",
+      "segment": "C",
+      "offsetM": 19,
+      "condition": "silt"
+    },
+    {
+      "id": "N11",
+      "segment": "E",
+      "offsetM": 1,
+      "condition": "clear"
+    },
+    {
+      "id": "N12",
+      "segment": "D",
+      "offsetM": 0,
+      "condition": "clear"
+    }
+  ]
+}
